@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(164, 244, 244);
+        }
+   /* BLOG TITLE BAR */
+.parentb{
+    background-color: rgba(60, 188, 173, 0.829);
+}
+.triple {
+    color: white;
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+    font-size: 28px;
+    border-bottom: 3px solid black;
+}
+
+/* BLOG IMAGE SECTIONS */
+.fourth, .fourth1 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.fourth img, .fourth1 img {
+    width: 90%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.fourth img:hover,
+.fourth1 img:hover {
+    transform: translate(-10px, -10px);
+}
+  
+
+
+
+/* --- Responsive adjustments for tablets and phones --- */
+@media (max-width: 1024px) {
+  .fourth, .fourth1 {
+    gap: 12px;
+  }
+  .fourth img, .fourth1 img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .fourth, .fourth1 {
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+  }
+  .fourth img, .fourth1 img {
+    width: 95%;
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .triple h1 {
+    font-size: 18px;
+    padding: 7px;
+  }
+  .fourth img, .fourth1 img {
+    width: 100%;
+    height: 100px;
+    border-radius: 8px;
+  }
+  .parentb {
+    padding: 0 8px;
+  }
+}
+</style>
+
+</head>
+<body>
+    
+
+
+    <!-- BLOG SECTION -->
+   <div class="parentb">
+  <div class="triple">
+    <h1><i class="fa-solid fa-cart-shopping"></i> Latest from the Blog</h1>
+  </div>
+
+  <div class="fourth">
+    <div class="image1">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=60&w=500" alt="Europe River">
+      <p><b>This is a River in Europe</b></p>
+    </div>
+
+    <div class="image2">
+      <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&q=60&w=500" alt="Ship in America">
+      <p><b>Ship view in America</b></p>
+    </div>
+
+    <div class="image3">
+      <img src="https://plus.unsplash.com/premium_photo-1687653079484-12a596ddf7a9?auto=format&fit=crop&q=60&w=500" alt="Zoo in California">
+      <p><b>Zoo in California</b></p>
+    </div>
+  </div>
+
+  <div class="fourth1">
+    <div class="image4">
+      <img src="https://plus.unsplash.com/premium_photo-1664298585917-7a2cd44b4c35?auto=format&fit=crop&q=60&w=500" alt="Goa Trip">
+      <p><b>Goa with friends</b></p>
+    </div>
+
+    <div class="image5">
+      <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&q=60&w=500" alt="Mountain View">
+      <p><b>Mountain view awesome</b></p>
+    </div>
+
+    <div class="image6">
+      <img src="https://images.unsplash.com/photo-1645036995768-bd4ea2589808?auto=format&fit=crop&q=60&w=500" alt="Forest View">
+      <p><b>Forest view</b></p>
+    </div>
+  </div>
+  </div>
+
+</body>
+</html>
